@@ -3,7 +3,13 @@
   "WorkspaceRootPath": "\\\\Mac\\Home\\Downloads\\tpmodul4_103082400044\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{78F79D60-1AD0-4759-AB10-923BBE3DFE05}|tpmodul4_103082400044\\tpmodul4_103082400044.csproj|\\\\mac\\home\\downloads\\tpmodul4_103082400044\\tpmodul4_103082400044\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E1928B88-CE1F-4BB9-9A45-B7F82E9B0E7B}|DoorMachine1\\DoorMachine1.csproj|\\\\mac\\home\\downloads\\tpmodul4_103082400044\\doormachine1\\doormachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1928B88-CE1F-4BB9-9A45-B7F82E9B0E7B}|DoorMachine1\\DoorMachine.csproj|\\\\mac\\home\\downloads\\tpmodul4_103082400044\\doormachine1\\doormachine.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78F79D60-1AD0-4759-AB10-923BBE3DFE05}|tpmodul4_103082400044\\tpmodul4_103082400044.csproj|\\\\mac\\home\\downloads\\tpmodul4_103082400044\\tpmodul4_103082400044\\kodepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -13,19 +19,45 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "\\\\Mac\\Home\\Downloads\\tpmodul4_103082400044\\tpmodul4_103082400044\\Program.cs",
-              "RelativeDocumentMoniker": "tpmodul4_103082400044\\Program.cs",
-              "ToolTip": "\\\\Mac\\Home\\Downloads\\tpmodul4_103082400044\\tpmodul4_103082400044\\Program.cs",
-              "RelativeToolTip": "tpmodul4_103082400044\\Program.cs",
+              "DocumentIndex": 1,
+              "Title": "DoorMachine.csproj",
+              "DocumentMoniker": "\\\\Mac\\Home\\Downloads\\tpmodul4_103082400044\\DoorMachine1\\DoorMachine.csproj",
+              "RelativeDocumentMoniker": "DoorMachine1\\DoorMachine.csproj",
+              "ToolTip": "\\\\Mac\\Home\\Downloads\\tpmodul4_103082400044\\DoorMachine1\\DoorMachine.csproj",
+              "RelativeToolTip": "DoorMachine1\\DoorMachine.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-14T07:41:19.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DoorMachine.cs",
+              "DocumentMoniker": "\\\\Mac\\Home\\Downloads\\tpmodul4_103082400044\\DoorMachine1\\DoorMachine.cs",
+              "RelativeDocumentMoniker": "DoorMachine1\\DoorMachine.cs",
+              "ToolTip": "\\\\Mac\\Home\\Downloads\\tpmodul4_103082400044\\DoorMachine1\\DoorMachine.cs",
+              "RelativeToolTip": "DoorMachine1\\DoorMachine.cs",
+              "ViewState": "AgIAABkAAABwZWZmZmYzwC0AAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-14T06:43:55.892Z",
+              "WhenOpened": "2026-03-14T07:40:53.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "KodePos.cs",
+              "DocumentMoniker": "\\\\Mac\\Home\\Downloads\\tpmodul4_103082400044\\tpmodul4_103082400044\\KodePos.cs",
+              "RelativeDocumentMoniker": "tpmodul4_103082400044\\KodePos.cs",
+              "ToolTip": "\\\\Mac\\Home\\Downloads\\tpmodul4_103082400044\\tpmodul4_103082400044\\KodePos.cs",
+              "RelativeToolTip": "tpmodul4_103082400044\\KodePos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T06:46:35.585Z",
               "EditorCaption": ""
             }
           ]

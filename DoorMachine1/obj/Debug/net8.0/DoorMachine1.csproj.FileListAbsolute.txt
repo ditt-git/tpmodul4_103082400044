@@ -1,0 +1,15 @@
+\\Mac\Home\Downloads\tpmodul4_103082400044\DoorMachine1\bin\Debug\net8.0\DoorMachine1.exe
+\\Mac\Home\Downloads\tpmodul4_103082400044\DoorMachine1\bin\Debug\net8.0\DoorMachine1.deps.json
+\\Mac\Home\Downloads\tpmodul4_103082400044\DoorMachine1\bin\Debug\net8.0\DoorMachine1.runtimeconfig.json
+\\Mac\Home\Downloads\tpmodul4_103082400044\DoorMachine1\bin\Debug\net8.0\DoorMachine1.dll
+\\Mac\Home\Downloads\tpmodul4_103082400044\DoorMachine1\bin\Debug\net8.0\DoorMachine1.pdb
+\\Mac\Home\Downloads\tpmodul4_103082400044\DoorMachine1\obj\Debug\net8.0\DoorMachine1.GeneratedMSBuildEditorConfig.editorconfig
+\\Mac\Home\Downloads\tpmodul4_103082400044\DoorMachine1\obj\Debug\net8.0\DoorMachine1.AssemblyInfoInputs.cache
+\\Mac\Home\Downloads\tpmodul4_103082400044\DoorMachine1\obj\Debug\net8.0\DoorMachine1.AssemblyInfo.cs
+\\Mac\Home\Downloads\tpmodul4_103082400044\DoorMachine1\obj\Debug\net8.0\DoorMachine1.csproj.CoreCompileInputs.cache
+\\Mac\Home\Downloads\tpmodul4_103082400044\DoorMachine1\obj\Debug\net8.0\DoorMachine1.sourcelink.json
+\\Mac\Home\Downloads\tpmodul4_103082400044\DoorMachine1\obj\Debug\net8.0\DoorMachine1.dll
+\\Mac\Home\Downloads\tpmodul4_103082400044\DoorMachine1\obj\Debug\net8.0\refint\DoorMachine1.dll
+\\Mac\Home\Downloads\tpmodul4_103082400044\DoorMachine1\obj\Debug\net8.0\DoorMachine1.pdb
+\\Mac\Home\Downloads\tpmodul4_103082400044\DoorMachine1\obj\Debug\net8.0\DoorMachine1.genruntimeconfig.cache
+\\Mac\Home\Downloads\tpmodul4_103082400044\DoorMachine1\obj\Debug\net8.0\ref\DoorMachine1.dll

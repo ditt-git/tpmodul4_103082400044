@@ -1,0 +1,15 @@
+\\Mac\Home\Downloads\tpmodul4_103082400044\tpmodul4_103082400044\bin\Debug\net8.0\KodePos.exe
+\\Mac\Home\Downloads\tpmodul4_103082400044\tpmodul4_103082400044\bin\Debug\net8.0\KodePos.deps.json
+\\Mac\Home\Downloads\tpmodul4_103082400044\tpmodul4_103082400044\bin\Debug\net8.0\KodePos.runtimeconfig.json
+\\Mac\Home\Downloads\tpmodul4_103082400044\tpmodul4_103082400044\bin\Debug\net8.0\KodePos.dll
+\\Mac\Home\Downloads\tpmodul4_103082400044\tpmodul4_103082400044\bin\Debug\net8.0\KodePos.pdb
+\\Mac\Home\Downloads\tpmodul4_103082400044\tpmodul4_103082400044\obj\Debug\net8.0\KodePos.GeneratedMSBuildEditorConfig.editorconfig
+\\Mac\Home\Downloads\tpmodul4_103082400044\tpmodul4_103082400044\obj\Debug\net8.0\KodePos.AssemblyInfoInputs.cache
+\\Mac\Home\Downloads\tpmodul4_103082400044\tpmodul4_103082400044\obj\Debug\net8.0\KodePos.AssemblyInfo.cs
+\\Mac\Home\Downloads\tpmodul4_103082400044\tpmodul4_103082400044\obj\Debug\net8.0\KodePos.csproj.CoreCompileInputs.cache
+\\Mac\Home\Downloads\tpmodul4_103082400044\tpmodul4_103082400044\obj\Debug\net8.0\KodePos.sourcelink.json
+\\Mac\Home\Downloads\tpmodul4_103082400044\tpmodul4_103082400044\obj\Debug\net8.0\KodePos.dll
+\\Mac\Home\Downloads\tpmodul4_103082400044\tpmodul4_103082400044\obj\Debug\net8.0\refint\KodePos.dll
+\\Mac\Home\Downloads\tpmodul4_103082400044\tpmodul4_103082400044\obj\Debug\net8.0\KodePos.pdb
+\\Mac\Home\Downloads\tpmodul4_103082400044\tpmodul4_103082400044\obj\Debug\net8.0\KodePos.genruntimeconfig.cache
+\\Mac\Home\Downloads\tpmodul4_103082400044\tpmodul4_103082400044\obj\Debug\net8.0\ref\KodePos.dll

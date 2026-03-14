@@ -14,9 +14,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "\\\\Mac\\Home\\Downloads\\tpmodul4_103082400044\\tpmodul4_103082400044\\tpmodul4_103082400044.csproj",
-      "projectName": "tpmodul4_103082400044",
-      "projectPath": "\\\\Mac\\Home\\Downloads\\tpmodul4_103082400044\\tpmodul4_103082400044\\tpmodul4_103082400044.csproj",
+      "projectUniqueName": "\\\\Mac\\Home\\Downloads\\tpmodul4_103082400044\\tpmodul4_103082400044\\KodePos.csproj",
+      "projectName": "KodePos",
+      "projectPath": "\\\\Mac\\Home\\Downloads\\tpmodul4_103082400044\\tpmodul4_103082400044\\KodePos.csproj",
       "packagesPath": "C:\\Users\\firdaus-macbook\\.nuget\\packages\\",
       "outputPath": "\\\\Mac\\Home\\Downloads\\tpmodul4_103082400044\\tpmodul4_103082400044\\obj\\",
       "projectStyle": "PackageReference",

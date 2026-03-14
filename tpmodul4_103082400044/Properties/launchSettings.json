@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "tpmodul4_103082400044": {
+      "commandName": "Project"
+    },
+    "WSL": {
+      "commandName": "WSL2",
+      "distributionName": ""
+    }
+  }
+}
